@@ -1,0 +1,28 @@
+name: online_attendance_system
+description: Admin Panel for Online Attendance System
+publish_to: 'none'
+
+environment:
+  sdk: '^3.2.0'  # Ye line add karo
+
+version: 1.0.0+1
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  provider: ^6.1.1
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.1
+
+flutter:
+  uses-material-design: true
+  
+  assets:
+    - assets/images/
+    - assets/reels/
+    - assets/data/

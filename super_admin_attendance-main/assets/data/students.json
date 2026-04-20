@@ -1,0 +1,16 @@
+[
+  {
+    "id": "S001",
+    "name": "Anshika Kumari",
+    "email": "anshika@gmail.com",
+    "status": "active",
+    "photo": ""
+  },
+  {
+    "id": "S002",
+    "name": "Pankaj Kumar",
+    "email": "pankaj@gmail.com",
+    "status": "blocked",
+    "photo": ""
+  }
+]
